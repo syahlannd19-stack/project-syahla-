@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kafe Kopi Syahla</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Tema Kopi: Menggunakan warna coklat, krem, dan nuansa hangat */
+        body {
+            background-color: #F5F5DC; /* Krem sebagai background utama */
+            font-family: 'Arial', sans-serif;
+        }
+        .navbar {
+            background-color: #8B4513 !important; /* Coklat tua untuk navbar */
+        }
+        .bg-light {
+            background-color: #D2B48C !important; /* Tan (coklat muda) untuk sections */
+        }
+        .card {
+            border-color: #8B4513;
+        }
+        .card-body {
+            background-color: #FFF8DC; /* Cornsilk untuk card */
+        }
+        .btn-primary {
+            background-color: #8B4513;
+            border-color: #8B4513;
+        }
+        .btn-primary:hover {
+            background-color: #654321; /* Coklat lebih gelap saat hover */
+            border-color: #654321;
+        }
+        footer {
+            background-color: #8B4513 !important; /* Coklat untuk footer */
+        }
+        h2, h5 {
+            color: #8B4513; /* Coklat untuk heading */
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Kafe Kopi Syahla</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#tentang">Tentang Kafe</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu Kopi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="tentang" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h2>Tentang Kafe Kopi Syahla</h2>
+                    <p>Selamat datang di Kafe Kopi Syahla, tempat di mana aroma kopi segar menyapa setiap tamu. Kami menyajikan berbagai jenis kopi dari biji pilihan, diseduh dengan cinta untuk memberikan pengalaman yang hangat dan menenangkan. Nikmati suasana kafe yang cozy sambil menikmati secangkir kopi favorit Anda.</p>
+                </div>
+                <div class="col-md-3">
+                    <img src="kopi.jpg" alt="Gambar Kopi" class="img-fluid rounded w-50">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="py-5">
+        <div class="container">
+            <h2>Menu Kopi Kami</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>Espresso</h5>
+                            <p>Kopi hitam pekat yang kuat, sempurna untuk pecinta kopi sejati. Harga: Rp 25.000</p>
+                            <a href="#" class="btn btn-primary">Pesan</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>Cappuccino</h5>
+                            <p>Perpaduan espresso, susu, dan busa yang lembut. Harga: Rp 30.000</p>
+                            <a href="#" class="btn btn-primary">Pesan</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>Latte</h5>
+                            <p>Espresso dengan susu panas yang creamy. Harga: Rp 28.000</p>
+                            <a href="#" class="btn btn-primary">Pesan</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-white text-center py-3">
+        <p>&copy; 2023 Kafe Kopi Syahla. Dibuat dengan Bootstrap dan Tema Kopi.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
